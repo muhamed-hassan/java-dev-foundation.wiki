@@ -15,10 +15,20 @@ Happy learning 😉
     - [Primitive Types](https://en.wikibooks.org/wiki/Java_Programming/Primitive_Types)
 
 * [Lesson 3](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson3)
+  - Operators
+    - [Arithmetic Operators](https://en.wikibooks.org/wiki/Java_Programming/Arithmetic_expressions)
+    - [Logical Operators](https://en.wikibooks.org/wiki/Java_Programming/Boolean_expressions)
+    - Conditional Operators => `condition-expression ? expression-if-true : expression-if-false`
 
 * [Lesson 4](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson4)
+  - Flow of control
+    - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/Java_Programming/Conditional_blocks)
+    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/Java_Programming/Loop_blocks)       
 
 * [Lesson 5](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson5)
+  - Strings
+    - [Tutorial 1](https://en.wikibooks.org/wiki/Java_Programming/API/java.lang.String)
+    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Strings_and_things)
 
 * [Lesson 6](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson6)
 
