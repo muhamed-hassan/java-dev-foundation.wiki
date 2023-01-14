@@ -6,7 +6,7 @@
 
 # References:
 
-* [Java Programming Language - Wiki-Overview)](https://en.wikipedia.org/wiki/Java_(programming_language))
+* [Java Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/Java_(programming_language))
 
 * [Java Programming - Wiki-Book](https://en.wikibooks.org/wiki/Java_Programming)
 
