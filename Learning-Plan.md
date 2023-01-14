@@ -51,7 +51,20 @@ Happy learning 😉
     - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
 
 * [Lesson 9](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson9)
+  - Object Oriented Programming
+    - [Tutorial 1](https://en.wikipedia.org/wiki/Object-oriented_programming)
+    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Object-oriented_programming)
+    - [Tutorial 3](https://en.wikibooks.org/wiki/Object_Oriented_Programming)
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
+  - Collections
+    - [List (abstract data type)](https://en.wikipedia.org/wiki/List_(abstract_data_type))
+    - [ArrayList](https://en.wikibooks.org/wiki/Java_Programming/ArrayList)
+    - [Set (abstract data type)](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
+    - [Associative array](https://en.wikipedia.org/wiki/Associative_array)
+    - [Map](https://en.wikibooks.org/wiki/Java_Programming/Map)
+    - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
 
 * [Lesson 11](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson11)
+  - Exceptions Handling
+    - [Exceptions](https://en.wikibooks.org/wiki/Java_Programming/Exceptions)
