@@ -31,10 +31,24 @@ Happy learning 😉
     - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Strings_and_things)
 
 * [Lesson 6](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson6)
+  - Arrays
+    - [Tutorial 1](https://en.wikibooks.org/wiki/Java_Programming/Arrays)
+    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Arrays)
 
 * [Lesson 7](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson7)
+  - Methods (Functions)
+    - [Tutorial 1](https://en.wikibooks.org/wiki/Java_Programming/Methods)
+    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Methods)
 
 * [Lesson 8](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson8)
+  - Objects
+    - [Classes and Objects](https://en.wikibooks.org/wiki/Java_Programming/Classes_and_Objects)
+    - [Classes, Objects and Types](https://en.wikibooks.org/wiki/Java_Programming/Classes,_Objects_and_Types)
+    - [Create your own objects](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Create_your_own_objects)
+    - [Object Lifecycle](https://en.wikibooks.org/wiki/Java_Programming/Object_Lifecycle)
+    - [Scope](https://en.wikibooks.org/wiki/Java_Programming/Scope)
+    - [Overloading Methods and Constructors](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
+    - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
 
 * [Lesson 9](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson9)
 
