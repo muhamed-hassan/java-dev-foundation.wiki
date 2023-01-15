@@ -71,5 +71,7 @@ Happy learning 😉
     - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
 
 * [Lesson 11](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson11)
-  - Exceptions Handling
-    - [Exceptions](https://en.wikibooks.org/wiki/Java_Programming/Exceptions)
+  - [Exceptions Handling](https://en.wikibooks.org/wiki/Java_Programming/Exceptions)
+
+* [Lesson 12](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson12)
+  - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)    
