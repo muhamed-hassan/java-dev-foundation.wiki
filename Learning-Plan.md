@@ -1,6 +1,6 @@
 Open lessons by order, then check the added links to start on.
 
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a LEGAL company which is subject to a [governing system](https://en.wikipedia.org/wiki/Government) in the future.
+The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a LEGAL company which is subject to a [governing system](https://en.wikipedia.org/wiki/Government) in the future as a **Junior Java Developer [Backend]**.
 
 Happy learning 😉
 
