@@ -63,10 +63,7 @@ Happy learning 😉
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
   - Collections
-    - [List (abstract data type)](https://en.wikipedia.org/wiki/List_(abstract_data_type))
     - [ArrayList](https://en.wikibooks.org/wiki/Java_Programming/ArrayList)
-    - [Set (abstract data type)](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
-    - [Associative array](https://en.wikipedia.org/wiki/Associative_array)
     - [Map](https://en.wikibooks.org/wiki/Java_Programming/Map)
     - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
 
