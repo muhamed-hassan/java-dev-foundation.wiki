@@ -1,4 +1,6 @@
-# Prerequisite:
+# Prerequisites:
+
+* [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
 
 * [Data Structures and Algorithms Introduction](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
