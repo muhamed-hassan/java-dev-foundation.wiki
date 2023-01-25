@@ -53,15 +53,14 @@ Happy learning 😉
     - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
 
 * [Lesson 9](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson9)
-  - Object Oriented Programming (Modeling real world problems into mental models which will be translated later into Java code)
+  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into Java code)
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
       - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
-    - [Tutorial 1](https://en.wikipedia.org/wiki/Object-oriented_programming)
-    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Object-oriented_programming)
-    - [Tutorial 3](https://en.wikibooks.org/wiki/Object_Oriented_Programming)
+    - [Tutorial 1](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Object-oriented_programming)
+    - [Tutorial 2](https://en.wikibooks.org/wiki/Object_Oriented_Programming)
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
   - Collections
