@@ -53,7 +53,7 @@ Happy learning 😉
     - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
 
 * [Lesson 9](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson9)
-  - Object Oriented Programming (Modeling real world problems into mental models which will be translated later into java code)
+  - Object Oriented Programming (Modeling real world problems into mental models which will be translated later into Java code)
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
