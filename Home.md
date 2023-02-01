@@ -1,4 +1,4 @@
-# Curriculum:
+# Base to start as a Junior Java Developer [Backend] OR a Junior Java Developer [Mobile-Frontend]:
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
