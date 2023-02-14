@@ -1,11 +1,3 @@
-# Warning ⚠️:
-
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as:
-* a [**Junior Java Developer [Backend]**](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization). OR
-* a [**Junior Java Developer [Mobile-Frontend]**](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization).
-
-***
-
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
