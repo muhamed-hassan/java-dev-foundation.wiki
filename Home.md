@@ -1,3 +1,11 @@
+# Warning ⚠️:
+
+The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as:
+* a [**Junior Java Developer [Backend]**](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization). OR
+* a [**Junior Java Developer [Mobile-Frontend]**](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization).
+
+***
+
 # Base to start as a Junior Java Developer [Backend] OR a Junior Java Developer [Mobile-Frontend]:
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
