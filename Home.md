@@ -1,3 +1,7 @@
+![Java M1L1- Compilation Process ART 409](https://user-images.githubusercontent.com/17825804/219605110-53ce9583-3796-4c03-985e-e43c3c7b18fc.png)
+
+***
+
 # Warning ⚠️:
 
 The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as:
