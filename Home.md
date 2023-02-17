@@ -33,3 +33,6 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 ***
 
 Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wiki/Eclipse-IDE) 😍
+
+![Eclipse-IDE-Logo](https://user-images.githubusercontent.com/17825804/219604991-3bb1e471-26bf-40d3-a4f7-29ef5b3a2810.jpg)
+
