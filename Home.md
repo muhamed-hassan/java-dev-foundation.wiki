@@ -10,7 +10,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 ***
 
-# Base to start as a Junior Java Developer [Backend] OR a Junior Java Developer [Mobile-Frontend]:
+# Base to start as a [Junior Java Developer [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D) OR a [Junior Java Developer [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D):
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
