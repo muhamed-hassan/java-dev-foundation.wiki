@@ -10,7 +10,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 ***
 
-# Base to start:
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
