@@ -82,3 +82,9 @@ Happy learning 😉
   - Regular Expressions
     - [Overview](https://en.wikipedia.org/wiki/Regular_expression)
     - [Application in Java](https://en.wikibooks.org/wiki/Java_Programming/Regular_Expressions)
+
+* Lesson 14
+  - [Packages](https://en.wikibooks.org/wiki/Java_Programming/Packages)
+
+* Lesson 15
+  - [Enums](https://www.w3schools.com/java/java_enums.asp)
