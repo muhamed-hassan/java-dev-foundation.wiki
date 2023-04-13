@@ -88,3 +88,10 @@ Happy learning 😉
 
 * Lesson 15
   - [Enums](https://www.w3schools.com/java/java_enums.asp)
+
+* Lesson 16
+  - Java File Handling tutorials:
+    - [Java Files](https://www.w3schools.com/java/java_files.asp)
+    - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
+    - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
+    - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
