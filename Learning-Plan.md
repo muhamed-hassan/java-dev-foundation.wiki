@@ -96,3 +96,6 @@ Happy learning 😉
 
 * Lesson 17
   - [interface](https://www.w3schools.com/java/java_interface.asp)
+
+* Lesson 18
+  - [Comments](https://en.wikibooks.org/wiki/Java_Programming/Comments)
