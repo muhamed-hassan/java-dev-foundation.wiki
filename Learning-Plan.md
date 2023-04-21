@@ -64,18 +64,23 @@ Happy learning 😉
       - [Polymorphism](https://www.w3schools.com/java/java_polymorphism.asp), 
         - [Overloading Methods and Constructors](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
       - [Encapsulation](https://www.w3schools.com/java/java_encapsulation.asp)
+        - [Access modifiers](https://www.w3schools.com/java/java_modifiers.asp)
+        - [Class attributes](https://www.w3schools.com/java/java_class_attributes.asp)
+        - [Class methods](https://www.w3schools.com/java/java_class_methods.asp)
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
     - [ArrayList](https://en.wikibooks.org/wiki/Java_Programming/ArrayList)
     - [Map](https://en.wikibooks.org/wiki/Java_Programming/Map)
     - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
+    - [Iterator](https://www.w3schools.com/java/java_iterator.asp)
 
 * [Lesson 11](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson11)
   - [Exceptions Handling](https://en.wikibooks.org/wiki/Java_Programming/Exceptions)
 
 * [Lesson 12](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson12)
-  - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)    
+  - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
+  - [Wrapper classes](https://www.w3schools.com/java/java_wrapper_classes.asp) 
 
 * [Lesson 13](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson13)
   - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
