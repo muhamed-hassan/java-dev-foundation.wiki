@@ -92,3 +92,6 @@ Happy learning 😉
     - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
     - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
     - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
+
+* Lesson 17
+  - [interface](https://www.w3schools.com/java/java_interface.asp)
