@@ -79,9 +79,8 @@ Happy learning 😉
   - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)    
 
 * [Lesson 13](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson13)
-  - Regular Expressions
-    - [Overview](https://en.wikipedia.org/wiki/Regular_expression)
-    - [Application in Java](https://en.wikibooks.org/wiki/Java_Programming/Regular_Expressions)
+  - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
+    - [Usage in Java](https://en.wikibooks.org/wiki/Java_Programming/Regular_Expressions)
 
 * [Lesson 14](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson14)
   - [Packages](https://en.wikibooks.org/wiki/Java_Programming/Packages)
