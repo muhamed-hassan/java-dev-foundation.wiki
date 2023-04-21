@@ -64,7 +64,6 @@ Happy learning 😉
       - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
     - [Tutorial 1](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Object-oriented_programming)
-    - [Tutorial 2](https://en.wikibooks.org/wiki/Object_Oriented_Programming)
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
