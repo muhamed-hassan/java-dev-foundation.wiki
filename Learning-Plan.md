@@ -67,7 +67,7 @@ Happy learning 😉
     - [Tutorial 2](https://en.wikibooks.org/wiki/Object_Oriented_Programming)
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
-  - Collections
+  - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
     - [ArrayList](https://en.wikibooks.org/wiki/Java_Programming/ArrayList)
     - [Map](https://en.wikibooks.org/wiki/Java_Programming/Map)
     - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
