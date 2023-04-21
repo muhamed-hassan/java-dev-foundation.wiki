@@ -16,7 +16,7 @@ Happy learning 😉
   - [Hello world to Java](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Introduction)
 
 * [Lesson 2](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson2)
-  - Data types
+  - [Data types](https://www.w3schools.com/java/java_data_types.asp)
     - [Variables](https://en.wikibooks.org/wiki/Java_Programming/Variables)
     - [Primitive Types](https://en.wikibooks.org/wiki/Java_Programming/Primitive_Types)
     - [Type Casting](https://www.w3schools.com/java/java_type_casting.asp)
