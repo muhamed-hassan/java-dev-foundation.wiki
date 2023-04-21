@@ -53,17 +53,16 @@ Happy learning 😉
     - [Create your own objects](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Create_your_own_objects)
     - [Object Lifecycle](https://en.wikibooks.org/wiki/Java_Programming/Object_Lifecycle)
     - [Scope](https://en.wikibooks.org/wiki/Java_Programming/Scope)
-    - [Overloading Methods and Constructors](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
     - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
 
 * [Lesson 9](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson9)
-  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into Java code)
+  - [Object Oriented Programming](https://www.w3schools.com/java/java_oop.asp) AKA Modeling real world problems into mental models which will be translated later into Java code
     - Concepts:
-      - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
-      - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
-      - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
-      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
-    - [Tutorial 1](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Object-oriented_programming)
+      - [Abstraction](https://www.w3schools.com/java/java_abstract.asp), 
+      - [Inheritance](https://www.w3schools.com/java/java_inheritance.asp), 
+      - [Polymorphism](https://www.w3schools.com/java/java_polymorphism.asp), 
+        - [Overloading Methods and Constructors](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
+      - [Encapsulation](https://www.w3schools.com/java/java_encapsulation.asp)
 
 * [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
