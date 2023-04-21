@@ -19,6 +19,7 @@ Happy learning 😉
   - Data types
     - [Variables](https://en.wikibooks.org/wiki/Java_Programming/Variables)
     - [Primitive Types](https://en.wikibooks.org/wiki/Java_Programming/Primitive_Types)
+    - [Type Casting](https://www.w3schools.com/java/java_type_casting.asp)
 
 * [Lesson 3](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson3)
   - Operators
