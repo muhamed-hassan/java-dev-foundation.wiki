@@ -32,7 +32,9 @@ Happy learning 😉
     - Conditionals (if, if-else, switch)
       - [if, if-else](https://www.w3schools.com/java/java_conditions.asp)
       - [switch](https://www.w3schools.com/java/java_switch.asp)
-    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/Java_Programming/Loop_blocks)       
+    - Loops (while, do-while, for)
+      - [while, do-while](https://www.w3schools.com/java/java_while_loop.asp)
+      - [for](https://www.w3schools.com/java/java_for_loop.asp)
 
 * Lesson 5
   - [Arrays](https://www.w3schools.com/java/java_arrays.asp)
@@ -44,13 +46,8 @@ Happy learning 😉
     - [Parameters and Arguments](https://www.w3schools.com/java/java_methods_param.asp)
 
 * Lesson 7
-  - Objects
-    - [Classes and Objects](https://en.wikibooks.org/wiki/Java_Programming/Classes_and_Objects)
-    - [Classes, Objects and Types](https://en.wikibooks.org/wiki/Java_Programming/Classes,_Objects_and_Types)
-    - [Create your own objects](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Create_your_own_objects)
-    - [Object Lifecycle](https://en.wikibooks.org/wiki/Java_Programming/Object_Lifecycle)
-    - [Scope](https://en.wikibooks.org/wiki/Java_Programming/Scope)
-    - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
+  - [Classes/Objects](https://www.w3schools.com/java/java_classes.asp)
+  - [Constructors](https://www.w3schools.com/java/java_constructors.asp)
 
 * Lesson 8
   - [Object Oriented Programming](https://www.w3schools.com/java/java_oop.asp) AKA Modeling real world problems into mental models which will be translated later into Java code
