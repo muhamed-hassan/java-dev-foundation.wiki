@@ -35,6 +35,7 @@ Happy learning 😉
     - Loops (while, do-while, for)
       - [while, do-while](https://www.w3schools.com/java/java_while_loop.asp)
       - [for](https://www.w3schools.com/java/java_for_loop.asp)
+      - [break and continue](https://www.w3schools.com/java/java_break.asp)
 
 * Lesson 5
   - [Arrays](https://www.w3schools.com/java/java_arrays.asp)
