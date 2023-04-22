@@ -63,13 +63,14 @@ Happy learning 😉
 
 * Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
-    - [ArrayList](https://en.wikibooks.org/wiki/Java_Programming/ArrayList)
-    - [Map](https://en.wikibooks.org/wiki/Java_Programming/Map)
-    - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
+    - [ArrayList](https://www.w3schools.com/java/java_arraylist.asp)
+    - [HashSet](https://www.w3schools.com/java/java_hashset.asp)
+    - [HashMap](https://www.w3schools.com/java/java_hashmap.asp)
     - [Iterator](https://www.w3schools.com/java/java_iterator.asp)
+    - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
 
 * Lesson 10
-  - [Exceptions Handling](https://en.wikibooks.org/wiki/Java_Programming/Exceptions)
+  - [Exceptions Handling](https://www.w3schools.com/java/java_try_catch.asp)
 
 * Lesson 11
   - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
