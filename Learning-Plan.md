@@ -22,10 +22,10 @@ Happy learning 😉
     - [Type casting](https://www.w3schools.com/java/java_type_casting.asp)
 
 * Lesson 3
-  - Operators
-    - [Arithmetic Operators](https://en.wikibooks.org/wiki/Java_Programming/Arithmetic_expressions)
-    - [Logical Operators](https://en.wikibooks.org/wiki/Java_Programming/Boolean_expressions)
-    - [Conditional Operators => `condition-expression ? expression-if-true : expression-if-false`](https://www.w3schools.com/java/java_conditions_shorthand.asp)
+  - [Operators](https://www.w3schools.com/java/java_operators.asp)  
+    - Arithmetic
+    - Comparison
+    - Logical
 
 * Lesson 4
   - Flow of control
