@@ -12,36 +12,36 @@ Happy learning 😉
 
 ### Lessons:
 
-* [Lesson 1](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson1)
+* Lesson 1
   - [Hello world to Java](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Introduction)
 
-* [Lesson 2](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson2)
+* Lesson 2
   - [Data types](https://www.w3schools.com/java/java_data_types.asp)
     - [Variables](https://en.wikibooks.org/wiki/Java_Programming/Variables)
     - [Primitive Types](https://en.wikibooks.org/wiki/Java_Programming/Primitive_Types)
     - [Type Casting](https://www.w3schools.com/java/java_type_casting.asp)
 
-* [Lesson 3](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson3)
+* Lesson 3
   - Operators
     - [Arithmetic Operators](https://en.wikibooks.org/wiki/Java_Programming/Arithmetic_expressions)
     - [Logical Operators](https://en.wikibooks.org/wiki/Java_Programming/Boolean_expressions)
     - Conditional Operators => `condition-expression ? expression-if-true : expression-if-false`
 
-* [Lesson 4](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson4)
+* Lesson 4
   - Flow of control
     - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/Java_Programming/Conditional_blocks)
     - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/Java_Programming/Loop_blocks)       
 
-* [Lesson 5](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson6)
+* Lesson 5
   - Arrays
     - [Tutorial 1](https://en.wikibooks.org/wiki/Java_Programming/Arrays)
     - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Arrays)
 
-* [Lesson 6](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson7)
+* Lesson 6
   - [Methods (Functions)](https://www.w3schools.com/java/java_methods.asp)
     - [Parameters and Arguments](https://www.w3schools.com/java/java_methods_param.asp)
 
-* [Lesson 7](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson8)
+* Lesson 7
   - Objects
     - [Classes and Objects](https://en.wikibooks.org/wiki/Java_Programming/Classes_and_Objects)
     - [Classes, Objects and Types](https://en.wikibooks.org/wiki/Java_Programming/Classes,_Objects_and_Types)
@@ -50,7 +50,7 @@ Happy learning 😉
     - [Scope](https://en.wikibooks.org/wiki/Java_Programming/Scope)
     - [Defining Classes](https://en.wikibooks.org/wiki/Java_Programming/Defining_Classes)
 
-* [Lesson 8](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson9)
+* Lesson 8
   - [Object Oriented Programming](https://www.w3schools.com/java/java_oop.asp) AKA Modeling real world problems into mental models which will be translated later into Java code
     - Concepts:
       - [Abstraction](https://www.w3schools.com/java/java_abstract.asp), 
@@ -62,31 +62,31 @@ Happy learning 😉
         - [Class attributes](https://www.w3schools.com/java/java_class_attributes.asp)
         - [Class methods](https://www.w3schools.com/java/java_class_methods.asp)
 
-* [Lesson 9](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson10)
+* Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
     - [ArrayList](https://en.wikibooks.org/wiki/Java_Programming/ArrayList)
     - [Map](https://en.wikibooks.org/wiki/Java_Programming/Map)
     - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
     - [Iterator](https://www.w3schools.com/java/java_iterator.asp)
 
-* [Lesson 10](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson11)
+* Lesson 10
   - [Exceptions Handling](https://en.wikibooks.org/wiki/Java_Programming/Exceptions)
 
-* [Lesson 11](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson12)
+* Lesson 11
   - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
   - [Wrapper classes](https://www.w3schools.com/java/java_wrapper_classes.asp) 
 
-* [Lesson 12](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson13)
+* Lesson 12
   - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
     - [Usage in Java](https://en.wikibooks.org/wiki/Java_Programming/Regular_Expressions)
 
-* [Lesson 13](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson14)
+* Lesson 13
   - [Packages](https://en.wikibooks.org/wiki/Java_Programming/Packages)
 
-* [Lesson 14](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson15)
+* Lesson 14
   - [Enums](https://www.w3schools.com/java/java_enums.asp)
 
-* [Lesson 15](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson16)
+* Lesson 15
   - [File](https://en.wikipedia.org/wiki/File_system) Handling:
     - [Java Files](https://www.w3schools.com/java/java_files.asp)
     - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
