@@ -38,9 +38,8 @@ Happy learning 😉
     - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Arrays)
 
 * [Lesson 6](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson7)
-  - Methods (Functions)
-    - [Tutorial 1](https://en.wikibooks.org/wiki/Java_Programming/Methods)
-    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Methods)
+  - [Methods (Functions)](https://www.w3schools.com/java/java_methods.asp)
+    - [Parameters and Arguments](https://www.w3schools.com/java/java_methods_param.asp)
 
 * [Lesson 7](https://github.com/muhamed-hassan/Foundation/tree/master/src/com/lesson8)
   - Objects
