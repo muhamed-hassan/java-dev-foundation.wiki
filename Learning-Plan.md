@@ -17,19 +17,21 @@ Happy learning 😉
 
 * Lesson 2
   - [Data types](https://www.w3schools.com/java/java_data_types.asp)
-    - [Variables](https://en.wikibooks.org/wiki/Java_Programming/Variables)
-    - [Primitive Types](https://en.wikibooks.org/wiki/Java_Programming/Primitive_Types)
-    - [Type Casting](https://www.w3schools.com/java/java_type_casting.asp)
+    - [Variables](https://www.w3schools.com/java/java_variables.asp)
+    - [Non-Primitive data types](https://www.w3schools.com/java/java_data_types_non-prim.asp)
+    - [Type casting](https://www.w3schools.com/java/java_type_casting.asp)
 
 * Lesson 3
   - Operators
     - [Arithmetic Operators](https://en.wikibooks.org/wiki/Java_Programming/Arithmetic_expressions)
     - [Logical Operators](https://en.wikibooks.org/wiki/Java_Programming/Boolean_expressions)
-    - Conditional Operators => `condition-expression ? expression-if-true : expression-if-false`
+    - [Conditional Operators => `condition-expression ? expression-if-true : expression-if-false`](https://www.w3schools.com/java/java_conditions_shorthand.asp)
 
 * Lesson 4
   - Flow of control
-    - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/Java_Programming/Conditional_blocks)
+    - Conditionals (if, if-else, switch)
+      - [if, if-else](https://www.w3schools.com/java/java_conditions.asp)
+      - [switch](https://www.w3schools.com/java/java_switch.asp)
     - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/Java_Programming/Loop_blocks)       
 
 * Lesson 5
