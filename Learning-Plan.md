@@ -33,9 +33,9 @@ Happy learning 😉
     - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/Java_Programming/Loop_blocks)       
 
 * Lesson 5
-  - Arrays
-    - [Tutorial 1](https://en.wikibooks.org/wiki/Java_Programming/Arrays)
-    - [Tutorial 2](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Arrays)
+  - [Arrays](https://www.w3schools.com/java/java_arrays.asp)
+    - [Loop through an array](https://www.w3schools.com/java/java_arrays_loop.asp)
+    - [Multidimensional arrays](https://www.w3schools.com/java/java_arrays_multi.asp)
 
 * Lesson 6
   - [Methods (Functions)](https://www.w3schools.com/java/java_methods.asp)
