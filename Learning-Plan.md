@@ -13,7 +13,7 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [Hello world to Java](https://en.wikibooks.org/wiki/The_Way_of_the_Java/Introduction)
+  - [Hello world to Java](https://www.w3schools.com/java/java_getstarted.asp)
 
 * Lesson 2
   - [Data types](https://www.w3schools.com/java/java_data_types.asp)
