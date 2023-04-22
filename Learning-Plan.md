@@ -55,7 +55,7 @@ Happy learning 😉
       - [Abstraction](https://www.w3schools.com/java/java_abstract.asp), 
       - [Inheritance](https://www.w3schools.com/java/java_inheritance.asp), 
       - [Polymorphism](https://www.w3schools.com/java/java_polymorphism.asp), 
-        - [Overloading Methods and Constructors](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
+        - [Overloading and Overriding](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
       - [Encapsulation](https://www.w3schools.com/java/java_encapsulation.asp)
         - [Access modifiers](https://www.w3schools.com/java/java_modifiers.asp)
         - [Class attributes](https://www.w3schools.com/java/java_class_attributes.asp)
