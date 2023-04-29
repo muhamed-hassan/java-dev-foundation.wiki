@@ -36,6 +36,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
   - [Java Section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
+  - [Example in action](https://github.com/muhamed-hassan/Foundation/wiki/how-to-run-the-app-using-main-(-))
 
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
