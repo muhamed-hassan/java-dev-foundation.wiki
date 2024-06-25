@@ -28,6 +28,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [Computing](https://en.wikipedia.org/wiki/Computing)
 
+* [REST](https://en.wikipedia.org/wiki/REST)
+
 * [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
