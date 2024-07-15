@@ -50,3 +50,11 @@ Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wik
 
 ![Eclipse-IDE-Logo](https://user-images.githubusercontent.com/17825804/219604991-3bb1e471-26bf-40d3-a4f7-29ef5b3a2810.jpg)
 
+***
+
+![learn-java-with-ubiqum-logo](https://user-images.githubusercontent.com/17825804/219604766-39ec67b4-4787-4bf1-b7df-0e80e4e37729.png)
+
+***
+
+![Duke_(Java_mascot)_waving svg](https://user-images.githubusercontent.com/17825804/219604802-a8363471-8f29-4568-bc33-a4626553ff8b.png)
+
