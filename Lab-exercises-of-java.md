@@ -1,4 +1,4 @@
-![6874](https://github.com/user-attachments/assets/f81c52b2-5394-47d4-9f31-b3991656baeb)
+![746963652d6c6162732e706e67](https://github.com/user-attachments/assets/0195de7b-3e71-4c92-8402-6b7fc5ced3fc)
 
 ***
 ***
@@ -34,3 +34,19 @@ Area is 5.6 * 8.5 = 47.60
 
 Perimeter is 2 * (5.6 + 8.5) = 28.20
 ```
+
+***
+
+Write a Java program to convert temperature from 212 Fahrenheit degrees to its corresponding value in Celsius degrees.
+
+Fahrenheit = ( 9 / 5 ) Celsius + 32
+
+**Expected Output:** `212.0 degree Fahrenheit is equal to 100.0 in Celsius`
+
+***
+
+Write a Java program to create a class called "Cat" with instance variables name and age. Implement a default constructor that initializes the name to "Unknown" and the age to 0. Print the values of the variables.
+
+***
+
+Write a Java program to create a class called Dog with instance variables name and color. Implement a parameterized constructor that takes name and color as parameters and initializes the instance variables. Print the values of the variables.
