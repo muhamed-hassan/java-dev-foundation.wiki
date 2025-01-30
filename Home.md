@@ -59,5 +59,6 @@ Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wik
 
 ***
 
-![Duke_(Java_mascot)_waving svg](https://user-images.githubusercontent.com/17825804/219604802-a8363471-8f29-4568-bc33-a4626553ff8b.png)
+![Hips](https://github.com/user-attachments/assets/6ff00f73-a152-4279-a733-1ef6ec0923b9)
+
 
