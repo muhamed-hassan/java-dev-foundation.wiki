@@ -23,6 +23,10 @@ Write a Java program that displays the product of 25 by 5.
 
 Write a Java program to print the area and perimeter of a rectangle where Width = 5.5 and Height = 8.5
 
+Area of rectangle = length × width
+
+Perimeter of a rectangle = 2 (Length + Width)
+
 **Expected Output:**
 
 ```
