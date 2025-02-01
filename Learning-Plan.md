@@ -59,6 +59,7 @@ Happy learning 😉
         - [Access modifiers](https://www.w3schools.com/java/java_modifiers.asp)
         - [Class attributes](https://www.w3schools.com/java/java_class_attributes.asp)
         - [Class methods](https://www.w3schools.com/java/java_class_methods.asp)
+  - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
 
 * Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
