@@ -61,5 +61,8 @@ Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wik
 
 ![install-java-openjdk01](https://github.com/user-attachments/assets/b87e90bb-fdb2-4a71-96c0-bc176906ac25)
 
+***
+***
 
+[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
 
