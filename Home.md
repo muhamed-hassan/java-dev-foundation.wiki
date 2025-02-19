@@ -27,6 +27,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [The Way of the Java - Wiki-Book](https://en.wikibooks.org/wiki/The_Way_of_the_Java)
 
+* [Java the complete reference](https://github.com/user-attachments/files/18873317/java-the-complete-reference-8th-edition.pdf)
+
 * [Computing](https://en.wikipedia.org/wiki/Computing)
 
 * [REST](https://en.wikipedia.org/wiki/REST)
