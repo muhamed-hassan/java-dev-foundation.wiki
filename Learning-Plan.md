@@ -99,3 +99,9 @@ Happy learning 😉
 * Lesson 17
   - [Comments](https://en.wikibooks.org/wiki/Java_Programming/Comments)
   - [Reserved keywords](https://en.wikipedia.org/wiki/List_of_Java_keywords)
+
+* Lesson 18
+  - Memory management
+    - What is the GC?
+    - What is the stack?
+    - What is the heap?
