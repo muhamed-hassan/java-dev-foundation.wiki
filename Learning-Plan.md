@@ -13,6 +13,7 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
+  - [Overview](https://en.wikipedia.org/wiki/Java_(programming_language))
   - [Hello world to Java](https://www.w3schools.com/java/java_getstarted.asp)
 
 * Lesson 2
