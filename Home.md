@@ -21,19 +21,10 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # References:
 
-* [Java Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/Java_(programming_language))
-
-* [Java Programming - Wiki-Book](https://en.wikibooks.org/wiki/Java_Programming)
-
-* [The Way of the Java - Wiki-Book](https://en.wikibooks.org/wiki/The_Way_of_the_Java)
-
-* [Java the complete reference](https://github.com/user-attachments/files/18873317/java-the-complete-reference-8th-edition.pdf)
-
-* [Computing](https://en.wikipedia.org/wiki/Computing)
-
-* [REST](https://en.wikipedia.org/wiki/REST)
-
-* [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
+* Java programming language
+  - [Java programming language - Wikibook](https://en.wikibooks.org/wiki/Java_Programming)
+  - [The Way of the Java - Wikibook](https://en.wikibooks.org/wiki/The_Way_of_the_Java)
+  - [Java the complete reference](https://github.com/user-attachments/files/18873317/java-the-complete-reference-8th-edition.pdf)
 
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
   - [Java Section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
