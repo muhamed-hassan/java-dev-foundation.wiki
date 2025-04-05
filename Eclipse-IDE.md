@@ -35,6 +35,7 @@
 ![image y1](https://github.com/user-attachments/assets/8c7f52e5-5f54-40ba-80b6-b6aec5f88707)
 
 * `java -version`
+![image y2](https://github.com/user-attachments/assets/3704c41e-4677-4abc-ae5f-1424eff077d5)
 
 * `javac -version`
 
