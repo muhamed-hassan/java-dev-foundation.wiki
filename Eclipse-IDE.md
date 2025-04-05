@@ -9,17 +9,20 @@
 
 # Set environment variable of `JAVA_HOME` that points to the JDK folder
 
-* Path of JDK folder: `C:\Program Files\Java\jdk1.8.0_202`
+### Path of JDK folder: `C:\Program Files\Java\jdk1.8.0_202`
 
-* Add environment variable of `JAVA_HOME`
-  ![image 1](https://github.com/user-attachments/assets/7de9045b-4005-47e5-831e-0f05605853e3)
-  ![image 2](https://github.com/user-attachments/assets/e66b7bd5-63cf-48b6-bc72-cd4cf924d5e3)
-  ![image 3](https://github.com/user-attachments/assets/1f4e8d18-c590-48ba-b14d-99adba9aa4f2)
-  ![image 4](https://github.com/user-attachments/assets/9d53a957-8164-40d0-b2c6-041ef267ef1b)
-  ![image 5](https://github.com/user-attachments/assets/b1dd8643-5788-4359-9f65-b2ca2f9e2ccc)
-  ![image 6](https://github.com/user-attachments/assets/6b34e79d-e977-4db8-89ea-0b0d1f58bbb1)
+### Add environment variable of `JAVA_HOME`
+![image 1](https://github.com/user-attachments/assets/7de9045b-4005-47e5-831e-0f05605853e3)
+![image 2](https://github.com/user-attachments/assets/e66b7bd5-63cf-48b6-bc72-cd4cf924d5e3)
+![image 3](https://github.com/user-attachments/assets/1f4e8d18-c590-48ba-b14d-99adba9aa4f2)
+![image 4](https://github.com/user-attachments/assets/9d53a957-8164-40d0-b2c6-041ef267ef1b)
+![image 5](https://github.com/user-attachments/assets/b1dd8643-5788-4359-9f65-b2ca2f9e2ccc)
 
 # Update system-path by adding the bin sub-folder of the JDK folder
+![image 1](https://github.com/user-attachments/assets/7de9045b-4005-47e5-831e-0f05605853e3)
+![image 2](https://github.com/user-attachments/assets/e66b7bd5-63cf-48b6-bc72-cd4cf924d5e3)
+![image 3](https://github.com/user-attachments/assets/6b34e79d-e977-4db8-89ea-0b0d1f58bbb1)
+![image 4](https://github.com/user-attachments/assets/8d111a1b-58dd-4a35-a25e-b0e8b03d3225)
 
 # Verifying JDK installation using the command line as below:
 
