@@ -1,3 +1,5 @@
+![Thumbsup2](https://github.com/user-attachments/assets/9fcc7fbf-af1a-4f80-8752-527e4ee82dd9)
+
 ![JVM+work+2 0](https://github.com/user-attachments/assets/e06cdfe5-a12b-4578-aaf3-6271a8f65055)
 
 ***
@@ -45,10 +47,6 @@ Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wik
 ***
 
 ![learn-java-with-ubiqum-logo](https://user-images.githubusercontent.com/17825804/219604766-39ec67b4-4787-4bf1-b7df-0e80e4e37729.png)
-
-***
-
-![install-java-openjdk01](https://github.com/user-attachments/assets/b87e90bb-fdb2-4a71-96c0-bc176906ac25)
 
 ***
 ***
