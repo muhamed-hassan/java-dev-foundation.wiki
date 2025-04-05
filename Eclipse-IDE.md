@@ -9,7 +9,7 @@
 
 * [Eclipse](https://en.wikipedia.org/wiki/Eclipse_(software)) - ([Download Type for Windows OS 64 bits](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2020-06/R/eclipse-java-2020-06-R-win32-x86_64.zip))
   - Extract the downloaded `.zip` file, then open eclipse as below screenshot 
-![image](https://user-images.githubusercontent.com/17825804/212483426-8ea8326d-f139-4911-a2d9-af1ae753f352.png)
+![image](https://github.com/user-attachments/assets/892ae37d-20ea-45e2-bc4e-458255b5f313)
   - Clone this [repository](https://github.com/muhamed-hassan/Foundation) or download it, so you can start hands-on lessons
 ![image](https://user-images.githubusercontent.com/17825804/212483528-0ca1e609-9d3a-4689-93ab-ac4a683b6d5b.png)
   - `Import Projects` => `General` > `Exciting Projects into Workspace` => Then select downloaded project's folder to be opened later in this IDE => `Finish`
