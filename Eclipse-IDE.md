@@ -3,7 +3,7 @@
 ***
 ***
 
-# Download the `JDK`, then install it
+# [Download the `JDK`](https://drive.google.com/file/d/1_EZR-qYT2aVMNulYElEqoCzYd6YhgoaK/view?usp=sharing), then install it
 
 # Set environment variable of `JAVA_HOME` that points to the JDK folder
 
