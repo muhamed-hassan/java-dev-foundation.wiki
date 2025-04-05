@@ -9,6 +9,14 @@
 
 # Update system-path by adding the bin sub-folder of the JDK folder
 
+# Verifying JDK installation using the command line as below:
+
+* `echo %JAVA_HOME%`
+
+* `java -version`
+
+* `javac -version`
+
 # [IDE:](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 ## Eclipse IDE for Java Developers
