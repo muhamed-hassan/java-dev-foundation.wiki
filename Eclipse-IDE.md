@@ -7,6 +7,8 @@
 
 # Set environment variable of `JAVA_HOME` that points to the JDK folder
 
+* Path of JDK folder: `C:\Program Files\Java\jdk1.8.0_202`
+
 # Update system-path by adding the bin sub-folder of the JDK folder
 
 # Verifying JDK installation using the command line as below:
