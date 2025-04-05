@@ -5,6 +5,8 @@
 
 # [Download the `JDK`](https://drive.google.com/file/d/1_EZR-qYT2aVMNulYElEqoCzYd6YhgoaK/view?usp=sharing), then install it
 
+![image jdk](https://github.com/user-attachments/assets/6fc3dc56-2cfe-4b07-b955-5b8a0fd2d4d8)
+
 # Set environment variable of `JAVA_HOME` that points to the JDK folder
 
 * Path of JDK folder: `C:\Program Files\Java\jdk1.8.0_202`
