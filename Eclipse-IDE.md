@@ -38,6 +38,7 @@
 ![image y2](https://github.com/user-attachments/assets/3704c41e-4677-4abc-ae5f-1424eff077d5)
 
 * `javac -version`
+![image y3](https://github.com/user-attachments/assets/0701a4ea-2982-4efb-98bf-6a08e26528f7)
 
 # [IDE:](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
