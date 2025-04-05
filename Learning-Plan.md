@@ -4,6 +4,10 @@
 
 ***
 
+![JVM+work+2 0](https://github.com/user-attachments/assets/e06cdfe5-a12b-4578-aaf3-6271a8f65055)
+
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
