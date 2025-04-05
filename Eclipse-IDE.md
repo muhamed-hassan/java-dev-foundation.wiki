@@ -32,6 +32,7 @@
 # Verifying JDK installation using the command line as below:
 
 * `echo %JAVA_HOME%`
+![image y1](https://github.com/user-attachments/assets/8c7f52e5-5f54-40ba-80b6-b6aec5f88707)
 
 * `java -version`
 
