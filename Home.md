@@ -1,4 +1,4 @@
-![Java M1L1- Compilation Process ART 409](https://user-images.githubusercontent.com/17825804/219605110-53ce9583-3796-4c03-985e-e43c3c7b18fc.png)
+![JVM+work+2 0](https://github.com/user-attachments/assets/e06cdfe5-a12b-4578-aaf3-6271a8f65055)
 
 ***
 
