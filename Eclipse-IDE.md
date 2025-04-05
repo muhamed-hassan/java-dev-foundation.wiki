@@ -17,6 +17,7 @@
   ![image 3](https://github.com/user-attachments/assets/1f4e8d18-c590-48ba-b14d-99adba9aa4f2)
   ![image 4](https://github.com/user-attachments/assets/9d53a957-8164-40d0-b2c6-041ef267ef1b)
   ![image 5](https://github.com/user-attachments/assets/b1dd8643-5788-4359-9f65-b2ca2f9e2ccc)
+  ![image 6](https://github.com/user-attachments/assets/6b34e79d-e977-4db8-89ea-0b0d1f58bbb1)
 
 # Update system-path by adding the bin sub-folder of the JDK folder
 
