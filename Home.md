@@ -1,7 +1,5 @@
 ![Thumbsup2](https://github.com/user-attachments/assets/9fcc7fbf-af1a-4f80-8752-527e4ee82dd9)
 
-![JVM+work+2 0](https://github.com/user-attachments/assets/e06cdfe5-a12b-4578-aaf3-6271a8f65055)
-
 ***
 
 # Warning ⚠️:
