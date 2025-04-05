@@ -3,6 +3,12 @@
 ***
 ***
 
+# Download the `JDK`, then install it
+
+# Set environment variable of `JAVA_HOME` that points to the JDK folder
+
+# Update system-path by adding the bin sub-folder of the JDK folder
+
 # [IDE:](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 ## Eclipse IDE for Java Developers
