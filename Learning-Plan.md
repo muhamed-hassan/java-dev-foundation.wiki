@@ -113,6 +113,9 @@ Happy learning 😉
     - What is the [stack](https://github.com/muhamed-hassan/Foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/Foundation/wiki/Heap)?
 
+* Lesson 19
+  - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
+
 ***
 ***
 
