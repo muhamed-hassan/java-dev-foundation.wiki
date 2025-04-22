@@ -101,19 +101,16 @@ Happy learning 😉
     - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
 
 * Lesson 16
-  - [interface](https://www.w3schools.com/java/java_interface.asp)
-
-* Lesson 17
   - [Comments](https://en.wikibooks.org/wiki/Java_Programming/Comments)
   - [Reserved keywords](https://en.wikipedia.org/wiki/List_of_Java_keywords)
 
-* Lesson 18
+* Lesson 17
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/Foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/Foundation/wiki/Heap)?
 
-* Lesson 19
+* Lesson 18
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 ***
