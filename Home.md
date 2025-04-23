@@ -25,6 +25,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
   - [Java programming language - Wikibook](https://en.wikibooks.org/wiki/Java_Programming)
   - [The Way of the Java - Wikibook](https://en.wikibooks.org/wiki/The_Way_of_the_Java)
   - [Java the complete reference](https://github.com/user-attachments/files/18873317/java-the-complete-reference-8th-edition.pdf)
+  - [Java SE API documentation](https://docs.oracle.com/javase/8/docs/api/index.html)
 
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
   - [Java Section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
