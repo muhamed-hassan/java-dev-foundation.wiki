@@ -112,6 +112,7 @@ Happy learning 😉
 
 * Lesson 18
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
+  - [What is an annotation?](https://en.wikipedia.org/wiki/Java_annotation)
 
 ***
 ***
