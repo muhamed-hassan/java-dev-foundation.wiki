@@ -8,6 +8,15 @@
 
 ***
 
+# Java programming language manufacturing purpose:
+
+* Developing applications with high fluctuating loads in nature that will be deployed later on backend servers
+
+* Mobile applications development
+
+***
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
