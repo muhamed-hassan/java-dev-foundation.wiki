@@ -103,7 +103,11 @@ Happy learning 😉
   - [Enums](https://www.w3schools.com/java/java_enums.asp)
 
 * Lesson 15
-  - [File](https://en.wikipedia.org/wiki/File_system) Handling:
+  - OS topics about files handling:
+    - What is a [file](https://en.wikipedia.org/wiki/File_system)?
+    - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
+    - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
+  - File handling using programming:
     - [Java Files](https://www.w3schools.com/java/java_files.asp)
     - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
     - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
