@@ -27,12 +27,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
   - [Java the complete reference](https://github.com/user-attachments/files/18873317/java-the-complete-reference-8th-edition.pdf)
   - [Java SE API documentation](https://docs.oracle.com/javase/8/docs/api/index.html)
 
-* [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-  - [Java Section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
-  - [Example in action](https://github.com/muhamed-hassan/Foundation/wiki/how-to-run-the-app-using-main-(-))
-
-* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
-
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
