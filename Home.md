@@ -9,10 +9,15 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * a **Junior Java Developer [Mobile-Frontend]**.
 
 ***
+***
 
-# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+# Prerequisites:
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
+
+***
+
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of Java Programming Language](https://github.com/muhamed-hassan/Foundation/wiki/Learning-Plan)
   - [Lab exercises](https://github.com/muhamed-hassan/Foundation/wiki/Lab-exercises-of-java)
