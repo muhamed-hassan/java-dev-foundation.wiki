@@ -30,7 +30,7 @@ Happy learning 😉
   - [Hello world to Java](https://github.com/muhamed-hassan/Foundation/wiki/Hello-world-to-Java)
 
 * Lesson 2
-  - [Data types](https://www.w3schools.com/java/java_data_types.asp)
+  - [Data types](https://github.com/muhamed-hassan/Foundation/wiki/Data-types)
     - [Variables](https://www.w3schools.com/java/java_variables.asp)
     - [Non-Primitive data types](https://www.w3schools.com/java/java_data_types_non-prim.asp)
     - [Type casting](https://www.w3schools.com/java/java_type_casting.asp)
