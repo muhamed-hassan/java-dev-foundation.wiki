@@ -19,6 +19,8 @@
 
 Open lessons by order, then check the added links to start on.
 
+[Check the references section](https://github.com/muhamed-hassan/Foundation/wiki#references) to get more information about the required topics.
+
 Happy learning 😉
 
 ***
@@ -27,71 +29,74 @@ Happy learning 😉
 
 * Lesson 1
   - [Overview](https://en.wikipedia.org/wiki/Java_(programming_language))
-  - [Hello world to Java](https://github.com/muhamed-hassan/Foundation/wiki/Hello-world-to-Java)
 
-* Lesson 2
+* Lesson 2 
   - [Data types](https://github.com/muhamed-hassan/Foundation/wiki/Data-types)
-  - [Variables](https://github.com/muhamed-hassan/Foundation/wiki/Variables)
+  - Variables
 
 * Lesson 3
   - Operators 
-    - [Assignment](https://github.com/muhamed-hassan/Foundation/wiki/Assignment-operators)
-    - [Arithmetic](https://github.com/muhamed-hassan/Foundation/wiki/Arithmetic-operators)
-    - [Comparison](https://github.com/muhamed-hassan/Foundation/wiki/The-equality-and-relational-operators)
-    - [Logical](https://github.com/muhamed-hassan/Foundation/wiki/Logical-operators)
-    - [Unary operators](https://github.com/muhamed-hassan/Foundation/wiki/Unary-Operators)
-    - [Operators precedence](https://github.com/muhamed-hassan/Foundation/wiki/Operators-precedence)
+    - Assignment: `=`
+    - Arithmetic: `+, -, *, /, %`
+    - Comparison: `==, !=, >, >=, <, <=` 
+    - Logical: `&&, ||`
+    - Unary operators: `++, --`
+    - Operators precedence
 
 * Lesson 4
   - Flow of control
-    - Conditionals (if, if-else, switch)
-      - [if, if-else](https://www.w3schools.com/java/java_conditions.asp)
-      - [switch](https://www.w3schools.com/java/java_switch.asp)
-    - Loops (while, do-while, for)
-      - [while, do-while](https://www.w3schools.com/java/java_while_loop.asp)
-      - [for](https://www.w3schools.com/java/java_for_loop.asp)
-      - [break and continue](https://www.w3schools.com/java/java_break.asp)
+    - Conditionals
+      - if
+      - switch
+    - Loops
+      - while 
+      - for
+      - break and continue
 
 * Lesson 5
-  - [Arrays](https://www.w3schools.com/java/java_arrays.asp)
-    - [Loop through an array](https://www.w3schools.com/java/java_arrays_loop.asp)
-    - [Multidimensional arrays](https://www.w3schools.com/java/java_arrays_multi.asp)
+  - Arrays
+    - 1 dimensional array
+      - how to declare it
+      - how to initialize it
+      - how to loop through it
 
 * Lesson 6
-  - [Methods (Functions)](https://www.w3schools.com/java/java_methods.asp)
-    - [Parameters and Arguments](https://www.w3schools.com/java/java_methods_param.asp)
+  - Methods (Functions)
+    - Parameters and Arguments
 
 * Lesson 7
-  - [Classes/Objects](https://www.w3schools.com/java/java_classes.asp)
-  - [Constructors](https://www.w3schools.com/java/java_constructors.asp)
+  - What is a `class`?
+    - a template for creating an object
+    - class members: {fields, constructor, functions}
+  - What is an `object`?
+    - called an instance from a certain class
 
 * Lesson 8
-  - [Object Oriented Programming](https://www.w3schools.com/java/java_oop.asp) AKA Modeling real world problems into mental models which will be translated later into Java code
+  - Object Oriented Programming AKA Modeling real world problems into mental models which will be translated later into Java code
     - Concepts:
-      - [Abstraction](https://www.w3schools.com/java/java_abstract.asp), 
-      - [Inheritance](https://www.w3schools.com/java/java_inheritance.asp), 
-      - [Polymorphism](https://www.w3schools.com/java/java_polymorphism.asp), 
-        - [Overloading and Overriding](https://en.wikibooks.org/wiki/Java_Programming/Overloading_Methods_and_Constructors)
-      - [Encapsulation](https://www.w3schools.com/java/java_encapsulation.asp)
-        - [Access modifiers](https://www.w3schools.com/java/java_modifiers.asp)
-        - [Class attributes](https://www.w3schools.com/java/java_class_attributes.asp)
-        - [Class methods](https://www.w3schools.com/java/java_class_methods.asp)
+      - Abstraction, 
+      - Inheritance, 
+      - Polymorphism, 
+        - Overloading and overriding functions
+      - Encapsulation
+        - Access modifiers: {public, private, protected}
+        - Class members: fields and functions
+        - Getters and setters
   - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
 
 * Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
-    - [ArrayList](https://www.w3schools.com/java/java_arraylist.asp)
-    - [HashSet](https://www.w3schools.com/java/java_hashset.asp)
-    - [HashMap](https://www.w3schools.com/java/java_hashmap.asp)
-    - [Iterator](https://www.w3schools.com/java/java_iterator.asp)
+    - ArrayList
+    - HashSet
+    - HashMap
     - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
 
 * Lesson 10
-  - [Exceptions Handling](https://www.w3schools.com/java/java_try_catch.asp)
+  - Exceptions handling
 
 * Lesson 11
   - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
-  - [Wrapper classes](https://www.w3schools.com/java/java_wrapper_classes.asp) 
+  - Wrapper classes
 
 * Lesson 12
   - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
@@ -101,7 +106,7 @@ Happy learning 😉
   - [Packages](https://en.wikibooks.org/wiki/Java_Programming/Packages)
 
 * Lesson 14
-  - [Enums](https://www.w3schools.com/java/java_enums.asp)
+  - Enums
 
 * Lesson 15
   - OS topics about files handling:
@@ -109,10 +114,10 @@ Happy learning 😉
     - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
     - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
   - File handling using programming:
-    - [Java Files](https://www.w3schools.com/java/java_files.asp)
-    - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
-    - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
-    - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
+    - How to create file?
+    - How to delete a file?
+    - How to read a file?
+    - How to write to a file?
 
 * Lesson 16
   - [Comments](https://en.wikibooks.org/wiki/Java_Programming/Comments)
