@@ -39,7 +39,7 @@ Happy learning 😉
     - [Arithmetic](https://github.com/muhamed-hassan/Foundation/wiki/Arithmetic-operators)
     - [Comparison](https://github.com/muhamed-hassan/Foundation/wiki/The-equality-and-relational-operators)
     - [Logical](https://github.com/muhamed-hassan/Foundation/wiki/Logical-operators)
-    - Unary operators
+    - [Unary operators](https://github.com/muhamed-hassan/Foundation/wiki/Unary-Operators)
     - [Operators precedence](https://github.com/muhamed-hassan/Foundation/wiki/Operators-precedence)
 
 * Lesson 4
