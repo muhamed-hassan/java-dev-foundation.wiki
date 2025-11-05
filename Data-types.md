@@ -26,6 +26,6 @@
 
 ***
 
-# Non-primitive data types:
+# Non-primitive data types [called `reference types` because they refer to objects]:
   - built-in types: Strings, Arrays, ...
   - custom data types as utilizing `class` construct to built your own type based on the business need
