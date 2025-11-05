@@ -37,7 +37,7 @@ Happy learning 😉
   - Operators 
     - [Assignment](https://github.com/muhamed-hassan/Foundation/wiki/Assignment-operators)
     - [Arithmetic](https://github.com/muhamed-hassan/Foundation/wiki/Arithmetic-operators)
-    - Comparison
+    - [Comparison](https://github.com/muhamed-hassan/Foundation/wiki/The-equality-and-relational-operators)
     - Logical
 
 * Lesson 4
