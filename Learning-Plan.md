@@ -61,8 +61,8 @@ Happy learning 😉
       - how to loop through it
 
 * Lesson 6
-  - Methods (Functions)
-    - Parameters and Arguments
+  - Methods (functions)
+    - Parameters and arguments
 
 * Lesson 7
   - What is a `class`?
@@ -72,7 +72,7 @@ Happy learning 😉
     - called an instance from a certain class
 
 * Lesson 8
-  - Object Oriented Programming AKA Modeling real world problems into mental models which will be translated later into Java code
+  - Object oriented programming AKA modeling real world problems into mental models which will be translated later into Java code
     - Concepts:
       - Abstraction, 
       - Inheritance, 
@@ -89,7 +89,7 @@ Happy learning 😉
     - ArrayList
     - HashSet
     - HashMap
-    - [Comparing Objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
+    - [Comparing objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
 
 * Lesson 10
   - Exceptions handling
@@ -99,7 +99,7 @@ Happy learning 😉
   - Wrapper classes
 
 * Lesson 12
-  - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
+  - [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
     - [Usage in Java](https://en.wikibooks.org/wiki/Java_Programming/Regular_Expressions)
 
 * Lesson 13
@@ -135,7 +135,7 @@ Happy learning 😉
 
 * Lesson 19
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-    - [Java Section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
+    - [Java section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
     - [Example in action](https://github.com/muhamed-hassan/Foundation/wiki/how-to-run-the-app-using-main-(-))
 
 ***
