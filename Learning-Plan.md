@@ -27,7 +27,7 @@ Happy learning 😉
 
 * Lesson 1
   - [Overview](https://en.wikipedia.org/wiki/Java_(programming_language))
-  - [Hello world to Java](https://www.w3schools.com/java/java_getstarted.asp)
+  - [Hello world to Java](https://github.com/muhamed-hassan/Foundation/wiki/Hello-world-to-Java)
 
 * Lesson 2
   - [Data types](https://www.w3schools.com/java/java_data_types.asp)
