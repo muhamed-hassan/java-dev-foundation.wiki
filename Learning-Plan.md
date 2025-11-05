@@ -35,6 +35,7 @@ Happy learning 😉
 
 * Lesson 3
   - Operators 
+    - [Assignment](https://github.com/muhamed-hassan/Foundation/wiki/Assignment-operators)
     - [Arithmetic](https://github.com/muhamed-hassan/Foundation/wiki/Arithmetic-operators)
     - Comparison
     - Logical
