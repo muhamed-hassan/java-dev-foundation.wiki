@@ -31,7 +31,7 @@ Happy learning 😉
 
 * Lesson 2
   - [Data types](https://github.com/muhamed-hassan/Foundation/wiki/Data-types)
-    - [Variables](https://www.w3schools.com/java/java_variables.asp)
+    - [Variables](https://github.com/muhamed-hassan/Foundation/wiki/Variables)
     - [Non-Primitive data types](https://www.w3schools.com/java/java_data_types_non-prim.asp)
     - [Type casting](https://www.w3schools.com/java/java_type_casting.asp)
 
