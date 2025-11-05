@@ -38,7 +38,7 @@ Happy learning 😉
     - [Assignment](https://github.com/muhamed-hassan/Foundation/wiki/Assignment-operators)
     - [Arithmetic](https://github.com/muhamed-hassan/Foundation/wiki/Arithmetic-operators)
     - [Comparison](https://github.com/muhamed-hassan/Foundation/wiki/The-equality-and-relational-operators)
-    - Logical
+    - [Logical](https://github.com/muhamed-hassan/Foundation/wiki/Logical-operators)
 
 * Lesson 4
   - Flow of control
