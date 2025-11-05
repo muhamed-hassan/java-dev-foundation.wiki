@@ -31,8 +31,7 @@ Happy learning 😉
 
 * Lesson 2
   - [Data types](https://github.com/muhamed-hassan/Foundation/wiki/Data-types)
-    - [Variables](https://github.com/muhamed-hassan/Foundation/wiki/Variables)
-    - [Type casting](https://www.w3schools.com/java/java_type_casting.asp)
+  - [Variables](https://github.com/muhamed-hassan/Foundation/wiki/Variables)
 
 * Lesson 3
   - [Operators](https://www.w3schools.com/java/java_operators.asp)  
