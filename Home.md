@@ -39,6 +39,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
   - [Introduction to Java Programming](https://drive.google.com/file/d/19J5_eFEgIIIvNxRNsPjaChPghIk9Y7OS/view?usp=sharing)
   - [Java How to Program](https://drive.google.com/file/d/1tJqbWZ9HMnG871-tES-gCH08X1Xc_IuX/view?usp=sharing)
   - [Java the complete reference](https://github.com/user-attachments/files/18873317/java-the-complete-reference-8th-edition.pdf)
+  - [The Java™ Tutorials](https://docs.oracle.com/javase/tutorial/)
   - [Java SE API documentation](https://docs.oracle.com/javase/8/docs/api/index.html)
 
 ***
