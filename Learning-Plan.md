@@ -84,7 +84,7 @@ Happy learning 😉
         - Access modifiers: {public, private, protected}
         - Class members: fields and functions
         - Getters and setters
-  - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
+  - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
 
 * Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
