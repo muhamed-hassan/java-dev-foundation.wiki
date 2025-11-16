@@ -98,7 +98,6 @@ Happy learning 😉
 
 * Lesson 11
   - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
-  - Wrapper classes
 
 * Lesson 12
   - [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
