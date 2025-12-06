@@ -101,37 +101,33 @@ Happy learning 😉
   - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
 
 * Lesson 12
-  - [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
-    - [Usage in Java](https://en.wikibooks.org/wiki/Java_Programming/Regular_Expressions)
-
-* Lesson 13
   - [Packages](https://en.wikibooks.org/wiki/Java_Programming/Packages)
 
-* Lesson 14
+* Lesson 13
   - Enums
 
-* Lesson 15
+* Lesson 14
   - File handling:
     - How to create file?
     - How to delete a file?
     - How to read a file?
     - How to write to a file?
 
-* Lesson 16
+* Lesson 15
   - [Comments](https://en.wikibooks.org/wiki/Java_Programming/Comments)
   - [Reserved keywords](https://en.wikipedia.org/wiki/List_of_Java_keywords)
 
-* Lesson 17
+* Lesson 16
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/Foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/Foundation/wiki/Heap)?
 
-* Lesson 18
+* Lesson 17
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
   - [What is an annotation?](https://en.wikipedia.org/wiki/Java_annotation)
 
-* Lesson 19
+* Lesson 18
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [Java section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
     - [Example in action](https://github.com/muhamed-hassan/Foundation/wiki/how-to-run-the-app-using-main-(-))
