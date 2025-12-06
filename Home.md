@@ -54,6 +54,10 @@ Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wik
 
 ***
 
+After mastering the basics of Java programming language, you can start with the backend program or mobile-frontend program.
+
+***
+
 ![learn-java-with-ubiqum-logo](https://user-images.githubusercontent.com/17825804/219604766-39ec67b4-4787-4bf1-b7df-0e80e4e37729.png)
 
 ***
