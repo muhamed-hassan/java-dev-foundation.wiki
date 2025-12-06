@@ -14,6 +14,8 @@
 
 * Mobile applications development
 
+* Developing windows desktop applications 
+
 ***
 ***
 
