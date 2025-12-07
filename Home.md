@@ -20,6 +20,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of Java Programming Language](https://github.com/muhamed-hassan/Foundation/wiki/Learning-Plan)
+  - [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
   - [Lab exercises](https://github.com/muhamed-hassan/Foundation/wiki/Lab-exercises-of-java)
   - [How to debug Java application using Eclipse IDE?](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/gettingStarted/qs-13.htm?cp=1_1_0_11)
 
