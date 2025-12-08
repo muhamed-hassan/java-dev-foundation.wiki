@@ -90,20 +90,22 @@ Happy learning 😉
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
 
 * Lesson 9
-  - [Collections](https://en.wikibooks.org/wiki/Java_Programming/Collection)
-    - ArrayList
-    - HashSet
-    - HashMap
-    - [Comparing objects](https://en.wikibooks.org/wiki/Java_Programming/Comparing_Objects)
+  - Collections (Implemented data structures in Java)
+    - Types to focus on:
+      - List implemented as an **ArrayList**
+      - Set implemented as a **HashSet**
+      - Associative array implemented as a **HashMap**
+    - How to make each element unique in a collection using its identifier (id field)?
+      - Add the identifier into equals() and hashcode()
 
 * Lesson 10
   - Exceptions handling
 
 * Lesson 11
-  - [Generics](https://en.wikibooks.org/wiki/Java_Programming/Generics)   
+  - Generics 
 
 * Lesson 12
-  - [Packages](https://en.wikibooks.org/wiki/Java_Programming/Packages)
+  - Packages
 
 * Lesson 13
   - Enums
@@ -120,8 +122,8 @@ Happy learning 😉
     - How to write to a file?
 
 * Lesson 15
-  - [Comments](https://en.wikibooks.org/wiki/Java_Programming/Comments)
-  - [Reserved keywords](https://en.wikipedia.org/wiki/List_of_Java_keywords)
+  - Comments
+  - Reserved keywords
 
 * Lesson 16
   - Memory management
