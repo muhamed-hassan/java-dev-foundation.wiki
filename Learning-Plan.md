@@ -63,8 +63,8 @@ Happy learning 😉
       - how to loop through it
 
 * Lesson 6
-  - Methods (functions)    
-    - Method types: void and non-void
+  - Functions
+    - Types: void and non-void
     - Parameters and arguments
     - What is the `return` keyword?
 
