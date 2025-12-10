@@ -13,7 +13,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # Prerequisites:
 
-* [Introduction to algorithms and data structures](https://github.com/muhamed-hassan/ds_algo_intro)
+* [Operating systems](https://github.com/muhamed-hassan/operating-systems)
 
 ***
 
