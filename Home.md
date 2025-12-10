@@ -13,7 +13,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # Prerequisites:
 
-* [Operating systems](https://github.com/muhamed-hassan/operating-systems)
+* [Computer networks](https://github.com/muhamed-hassan/computer-networks)
 
 ***
 
