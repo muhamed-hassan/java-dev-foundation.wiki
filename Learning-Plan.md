@@ -88,6 +88,7 @@ Happy learning 😉
         - Class members: fields and functions
         - Getters and setters
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
+  - Class name (noun) vs. function name (verb)
 
 * Lesson 9
   - Collections (Implemented data structures in Java)
