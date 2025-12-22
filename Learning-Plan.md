@@ -1,7 +1,5 @@
 ![oskar-yildiz-gy08FXeM2L4-unsplash](https://user-images.githubusercontent.com/17825804/219601333-2e1690ee-08d8-4709-a235-5ecead74c737.jpg)
 
-![8151352-Hello-World-Wallpaper](https://github.com/user-attachments/assets/609a538e-842b-4cc3-9a20-a97be21bf643)
-
 ***
 
 ![JVM+work+2 0](https://github.com/user-attachments/assets/e06cdfe5-a12b-4578-aaf3-6271a8f65055)
@@ -135,7 +133,6 @@ Happy learning 😉
 * Lesson 18
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [Java section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
-    - [Example in action](https://github.com/muhamed-hassan/Foundation/wiki/how-to-run-the-app-using-main-(-))
 
 ***
 ***
