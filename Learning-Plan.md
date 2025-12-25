@@ -130,10 +130,6 @@ Happy learning 😉
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
   - [What is an annotation?](https://en.wikipedia.org/wiki/Java_annotation)
 
-* Lesson 18
-  - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-    - [Java section](https://en.wikipedia.org/wiki/Entry_point#Java) => Just ignore others and focus on Java one while reading but don't skip the introduction to understand more details regarding the application's entry point
-
 ***
 ***
 
