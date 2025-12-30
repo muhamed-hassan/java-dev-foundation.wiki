@@ -47,7 +47,7 @@ Happy coding with [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wik
 
 ***
 
-After mastering the basics of Java programming language, you can start with the [backend program](https://github.com/muhamed-hassan/java-backend-program) or mobile-frontend program.
+After mastering the basics of Java programming language, you can start with the [backend program](https://github.com/muhamed-hassan/java-backend-program) or [mobile-frontend program](https://github.com/muhamed-hassan/java-mobile-frontend-program).
 
 ***
 
