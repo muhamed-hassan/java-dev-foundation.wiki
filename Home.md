@@ -34,7 +34,6 @@
   - [Java programming language - Wikibook](https://en.wikibooks.org/wiki/Java_Programming)
   - [The Way of the Java - Wikibook](https://en.wikibooks.org/wiki/The_Way_of_the_Java)
 
-
 ***
 
 ![giphy-3](https://github.com/user-attachments/assets/a2211999-f50c-4091-a3ad-58d4d3343852)
