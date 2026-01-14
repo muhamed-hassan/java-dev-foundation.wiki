@@ -81,7 +81,7 @@ Happy learning 😉
       - Abstraction, 
       - Inheritance, 
         - Overloading and overriding functions
-        - Downcasting the parent reference into child reference 
+        - Downcasting the parent class reference into a child class reference 
       - Encapsulation
         - Access modifiers: {public, private, protected}
         - Class members: fields and functions
