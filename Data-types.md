@@ -30,3 +30,9 @@
   - called `reference types` because they refer to objects
   - built-in types: Strings, Arrays, ...
   - custom data types as utilizing `class` construct to built your own type based on the business need
+
+***
+***
+
+![531400431-3b1842cf-4750-445b-b675-b8b26476a3fc](https://github.com/user-attachments/assets/be154722-e6d4-4cf1-ada6-fe9ad3334177)
+
