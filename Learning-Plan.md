@@ -96,7 +96,7 @@ Happy learning 😉
       - Set implemented as a **HashSet**
       - Associative array implemented as a **HashMap**
     - How to make each element unique in a collection using its identifier (id field)?
-      - Add the identifier into equals() and hashcode()
+      - Add the identifier into [equals()](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals-java.lang.Object-java.lang.Object-) and [hashcode()](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#hash-java.lang.Object...-)
 
 * Lesson 10
   - Generics 
