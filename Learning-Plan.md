@@ -70,25 +70,21 @@ Happy learning 😉
   - What is a `class`?
     - represents a type
     - a template for creating an object
-    - class members: {fields, constructor, functions}
+    - class members: {fields, functions}
     - has 2 types as concrete class and abstract class
   - What is an `object`?
     - called an instance from a concrete class
-
-* Lesson 8
-  - Object oriented programming AKA modeling real world problems into mental models which will be translated later into Java code
-    - Concepts:
-      - Inheritance
-        - Code reuse        
-        - Overriding parent class functions
-      - Encapsulation
-        - Access modifiers: {public, private, protected}
-        - Class members: fields and functions
-        - Getters and setters
+  - Code reuse through inheritance
+    - parent class functions can be overridden 
+      - `super` keyword
+  - Encapsulation (How to form a class?)
+    - Access modifiers: {public, private, protected}
+    - Class members: fields and functions
+    - Getters and setters
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
   - Class name (noun) vs. function name (verb)
 
-* Lesson 9
+* Lesson 8
   - Collections (Implemented data structures in Java)
     - Types to focus on:
       - List implemented as an **ArrayList**
@@ -97,33 +93,33 @@ Happy learning 😉
     - How to make each element unique in a collection using its identifier (id field)?
       - Add the identifier into [equals()](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals-java.lang.Object-java.lang.Object-) and [hashcode()](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#hash-java.lang.Object...-)
 
-* Lesson 10
+* Lesson 9
   - Generics 
 
-* Lesson 11
+* Lesson 10
   - Packages
 
-* Lesson 12
+* Lesson 11
   - Enums
 
-* Lesson 13
+* Lesson 12
   - File handling:
     - How to create file?
     - How to delete a file?
     - How to read a file?
     - How to write to a file?
 
-* Lesson 14
+* Lesson 13
   - Comments
   - Reserved keywords
 
-* Lesson 15
+* Lesson 14
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/Foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/Foundation/wiki/Heap)?
 
-* Lesson 16
+* Lesson 15
   - [What is an annotation?](https://en.wikipedia.org/wiki/Java_annotation)
 
 ***
