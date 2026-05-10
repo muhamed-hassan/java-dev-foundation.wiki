@@ -103,23 +103,16 @@ Happy learning 😉
   - Enums
 
 * Lesson 12
-  - File handling:
-    - How to create file?
-    - How to delete a file?
-    - How to read a file?
-    - How to write to a file?
-
-* Lesson 13
   - Comments
   - Reserved keywords
 
-* Lesson 14
+* Lesson 13
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/Foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/Foundation/wiki/Heap)?
 
-* Lesson 15
+* Lesson 14
   - [What is an annotation?](https://en.wikipedia.org/wiki/Java_annotation)
 
 ***
