@@ -17,6 +17,20 @@
 ***
 ***
 
+# Program entry-point:
+
+```
+public class Launcher {
+
+    public static void main() {
+
+    }
+
+}
+```
+
+***
+
 Open lessons by order, then check the added links to start on.
 
 [Check the references section](https://github.com/muhamed-hassan/Foundation/wiki#references) to get more information about the required topics.
