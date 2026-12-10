@@ -101,9 +101,9 @@ Happy learning 😉
 * Lesson 8
   - Collections (Implemented data structures in Java)
     - Types to focus on:
-      - List implemented as an **ArrayList**
-      - Set implemented as a **HashSet**
-      - Associative array implemented as a **HashMap**
+      - List implemented as [ArrayList](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html) or [LinkedList](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedList.html)
+      - Set implemented as [HashSet](https://docs.oracle.com/javase/8/docs/api/java/util/HashSet.html) or [LinkedHashSet](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedHashSet.html)
+      - Associative array implemented as [HashMap](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html) or [LinkedHashMap](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedHashMap.html)
     - How to make each element unique in a collection using its identifier (id field)?
       - Add the identifier into [equals()](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals-java.lang.Object-java.lang.Object-) and [hashcode()](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#hash-java.lang.Object...-)
 
